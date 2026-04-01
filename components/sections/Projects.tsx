@@ -71,7 +71,7 @@ export function Projects() {
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               whileHover={{ y: -5 }}
-              className={`group flex flex-col overflow-hidden rounded-2xl bg-card border border-border/50  transition-all duration-500 hover:border-primary/50 relative ${project.borderGlow}`}
+              className={`group flex flex-col overflow-hidden rounded-2xl bg-card border border-border/50  transition-all duration-500 hover:border-primary/50 relative`}
             >
               {/* Project Abstract Visual (replaces image) */}
               <div className="h-56 w-full relative overflow-hidden border-b border-border/50">
